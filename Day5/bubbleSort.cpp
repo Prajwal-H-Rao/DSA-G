@@ -16,12 +16,18 @@ public:
     {
         for (int i = 0; i < array.size(); i++)
         {
+            int swapped = false;
             for (int j = 0; j < array.size() - i - 1; j++)
             {
                 if (array[j + 1] <= array[j])
                 {
                     swap(array[j + 1], array[j]);
+                    swapped = true;
                 }
+            }
+            if (!swapped)
+            {
+                break;
             }
         }
     }
